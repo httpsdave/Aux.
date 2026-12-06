@@ -110,6 +110,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/aa/71/89aa7108-af9c-0615-1035-4511d0d71ee4/mzaf_11298685763780480755.plus.aac.p.m4a",
       "album": "I NEVER LIKED YOU"
     },
+    "8 days of christmas::destiny s child": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/c7/c2/82c7c28b-2755-1ec7-ffe6-a878b331dd8c/mzi.pxpsgflw.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/82/78/3f8278f5-d2a0-4c0a-999a-8898e7e4794f/mzaf_3047734826171798152.plus.aac.p.m4a",
+      "album": "8 Days Of Christmas"
+    },
     "9 to 5::dolly parton": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/37/fa/d1/mzi.ecmonpil.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/83/42/7183429b-c504-9261-f5cb-5f41e3a532bc/mzaf_12589133056404920978.plus.aac.p.m4a",
@@ -133,6 +138,11 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/53/90/bf539045-3581-48eb-d97b-5376c2ec284d/mzaf_14324428194122059983.plus.aac.p.m4a",
       "album": "Have a Holly Jolly Christmas"
+    },
+    "a spaceman came travelling::chris de burgh": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/78/b6/e478b675-2cb2-a7b0-527b-ca8a68737f15/00602567778363.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/71/e5/ab71e55e-dfdc-9077-a50a-0754144f7556/mzaf_10147614440680310053.plus.aac.p.m4a",
+      "album": "Best Moves"
     },
     "about you::the 1975": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c7/98/1fc7988e-0a39-5724-1390-e45246250e24/198704825934_Cover.jpg/600x600bb.jpg",
@@ -688,6 +698,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/d7/b3/3bd7b3b3-8cab-d10c-934a-42ee6902bcbd/mzaf_16594195873383296587.plus.aac.p.m4a",
       "album": "Dandelion"
     },
+    "brand new chanel::slayyyter": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/f6/e1/f8f6e1ea-279c-c3a6-df70-37aedab1728b/196874456026.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/b6/e1/66b6e1ee-2cea-ba98-ca53-2ae13b134326/mzaf_3396294438659672321.plus.aac.p.m4a",
+      "album": "brand new chanel$ - Single"
+    },
     "break::jhen aiko": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/2a/f6/902af6c6-ebf0-7207-729f-3b1a28dbd1d4/25UM1IM84707.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/2d/2d/ee2d2d82-4076-7ef2-1154-092c8fdd59ca/mzaf_14633043486421108591.plus.aac.p.m4a",
@@ -900,10 +915,20 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/b0/e0/f9b0e068-29c8-ef10-7e57-6c2a9656f33d/mzaf_11668376369653060732.plus.aac.p.m4a",
       "album": "Christmas Lights - Single"
     },
+    "christmas time don t let the bells end::the darkness": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6f/11/3d/mzi.hkehmgkh.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/ab/81/4eab81d5-ae3d-a0a5-0900-952c690834d8/mzaf_15449390782405147199.plus.aac.p.m4a",
+      "album": "Christmas Time - Single"
+    },
     "christmas tree farm::taylor swift": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/55/5a/ca555a0e-c360-26e6-437d-098b0089482a/19UM1IM09492.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/8e/9a/b88e9a9f-f155-cfc7-619a-fc76d13bbb9d/mzaf_3447832727128002030.plus.aac.p.m4a",
       "album": "Christmas Tree Farm - Single"
+    },
+    "christmas wrapping single edit::the waitresses": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/f5/95/d5f59504-af8b-2d14-cec3-57f538674fe4/888608005777.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/fe/00/53fe0007-f1b8-298c-4db5-15ce24c9dad6/mzaf_5731939543961049800.plus.aac.p.m4a",
+      "album": "Deluxe Special"
     },
     "cigarette smoke::olivia rodrigo": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
@@ -1114,6 +1139,11 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/46/25/f746256d-c827-eb0d-32fe-de246f5553ec/26UMGIM78337.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/44/b0/8844b03b-b8d7-2c2e-8fe4-48ef1ead79fe/mzaf_3760884293304286027.plus.aac.p.m4a",
       "album": "xperiment"
+    },
+    "deck the hall::nat king cole": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/cd/0b/b6cd0b6a-f486-94a3-deab-83c1307e78f6/mzaf_15085527160724019617.plus.aac.p.m4a",
+      "album": "The Christmas Song (Expanded Edition)"
     },
     "deja vu::olivia rodrigo": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/600x600bb.jpg",
@@ -1638,8 +1668,8 @@
     },
     "freestyle::lil baby": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/2e/9b/e52e9bd5-761a-8665-542b-c7391e5c0f6c/mzaf_17420079795001025422.plus.aac.p.m4a",
-      "album": "Too Hard"
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/22/ee/8322ee4c-fc37-8521-aebd-0ed37635ad67/mzaf_11787025346566964813.plus.aac.p.m4a",
+      "album": "Decided 2"
     },
     "from the back::lil baby": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/df/3c/a2df3c58-fbda-cc45-b349-bad967c1e7a8/26UM1IM31430.rgb.jpg/600x600bb.jpg",
@@ -1863,6 +1893,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/43/86/5f4386eb-d74a-dda9-ceca-4af99eee7806/mzaf_9373825781399332815.plus.aac.p.m4a",
       "album": "Dopamine Chamber"
     },
+    "happy xmas war is over the ultimate mix::john lennon yoko ono": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/a0/94/10a094fd-a25a-c83f-512e-14f3020f8f3b/20UMGIM66609.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/9f/36/399f36c0-96ac-0f3e-68ae-2327ab849e06/mzaf_6721560965786188980.plus.aac.p.m4a",
+      "album": "Gimme Some Truth: The Ultimate Mixes (Deluxe Edition)"
+    },
     "hate how you look::josh ross": {
       "image_url": "https://cdn-images.dzcdn.net/images/cover/3dfa8c379851bee8dc0ac078aab63cde/1000x1000-000000-80-0-0.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/be/3a/53be3a3c-e491-2488-9e1c-869647dad1c0/mzaf_14279441713687327783.plus.aac.p.m4a",
@@ -2057,6 +2092,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/a6/b9/d3a6b9f2-5aac-d83d-2a87-1dd7694014cd/mzaf_12170448039375323937.plus.aac.p.m4a",
       "album": "Don't Look Down"
     },
+    "i believe in father christmas without orchestra::emerson lake palmer": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/e1/01/70e101da-73ce-897c-e6ac-2fcada44e280/4050538184839.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/5e/29/475e2999-2f72-f75e-c8c7-c0e8bddbbffd/mzaf_14602823130455495499.plus.aac.p.m4a",
+      "album": "Works, Vol. 2"
+    },
     "i can t love you anymore::ella langley morgan wallen": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/7a/6e/d97a6e25-ef5c-0c26-64e9-266c18641a57/196874324103.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/33/a4/5733a427-883b-586d-d90e-281c91d9ef4e/mzaf_201398670995826930.plus.aac.p.m4a",
@@ -2123,7 +2163,7 @@
     },
     "i m dat n a::future": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/40/0b/c8400bc1-1a56-56f0-ef19-0958f6ce510a/mzaf_9365424036238205362.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/ed/45/93ed45d1-a6cc-0f96-ee73-965e4b164ebb/mzaf_16265190470817442671.plus.aac.p.m4a",
       "album": "I NEVER LIKED YOU"
     },
     "i m spent::drake featuring loe shimmy": {
@@ -2191,8 +2231,8 @@
     },
     "iced coffee o mango shake::hev abi": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/48/6e/d5486ef9-3301-cd78-461c-d74907b8e355/4895241469190_3000.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/2e/4c/b82e4c29-1103-3d3f-fe84-06272e9e52cc/mzaf_15954429139628314197.plus.aac.p.m4a",
-      "album": "PAUTANG NG PAG-IBIG"
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/78/30/7e783054-922b-2ba6-45d2-3c5a606087e1/mzaf_16972680568466191846.plus.aac.p.m4a",
+      "album": "Burgis - Single"
     },
     "iconic by mistake::le sserafim illit katseye": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/22/91/79229159-769c-dd71-b5c3-2295e4fbb744/823375193074_Cover.jpg/600x600bb.jpg",
@@ -2682,6 +2722,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/99/be/7a99be65-b61e-8ade-3ecf-e9e4a51469e5/mzaf_17629475327419648552.plus.aac.p.m4a",
       "album": "Maverick \u201cAlmost Forever\u201d Ep"
     },
+    "lonely this christmas::mud": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/95/a8/73/95a87375-277f-da6f-7125-905c7601949c/077779398454.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/d6/e0/86d6e024-56c4-84db-af99-f3ea92d30321/mzaf_7078266250580891797.plus.aac.p.m4a",
+      "album": "Let's Have a Party - The Best of Mud"
+    },
     "look at me momma::rod wave": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/13/75/441375a6-a91b-05ec-7b61-b7d17a892469/196874739525.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/b7/20/8db72093-7f1f-f1fd-ff32-d645140a045c/mzaf_16942952957515529616.plus.aac.p.m4a",
@@ -2872,6 +2917,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/65/44/8d65448a-9158-b2d5-1b40-4bee59f60239/mzaf_7334810975397405657.plus.aac.p.m4a",
       "album": "Take Care (Deluxe Version)"
     },
+    "mary s boy child oh my lord::boney m": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/d6/c2/29d6c2c6-d44c-1837-44b0-db6f41d39ff7/mzaf_2767127278845815371.plus.aac.p.m4a",
+      "album": "Christmas Hits"
+    },
     "matadora::karol g": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/23/42/ad234234-6d17-0aab-7a21-adb56b1aa5c1/mzaf_13790075657909835118.plus.aac.p.m4a",
@@ -2969,7 +3019,7 @@
     },
     "money in the grave feat rick ross::drake": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/31/bf/5b31bf6d-0a7f-ad73-426f-72948846bef2/19UMGIM54644.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/f5/04/07f50450-075d-8bd2-6a1e-78e03e0b31d1/mzaf_10966572582739386326.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/6f/14/f46f1484-d4fc-fd11-5de6-50c6cbe8f1d1/mzaf_6036980944069893228.plus.aac.p.m4a",
       "album": "The Best In The World Pack - Single"
     },
     "money over everything::future": {
@@ -3491,9 +3541,9 @@
       "album": "Party In the U.S.A. - Single"
     },
     "party with the boys::don toliver": {
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/a4/0c/8fa40cc9-4fcd-2b1c-5d9a-718917370a71/075679549983.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/85/49/af8549ae-f408-7b71-5249-1ce2995e4e46/mzaf_7912770490207172737.plus.aac.p.m4a",
-      "album": "Party With The Boys - Single"
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/a3/0a/4fa30a82-b500-0b1c-841f-9ef2541f04bf/mzaf_14573370887284156721.plus.aac.p.m4a",
+      "album": "NITROUS"
     },
     "pass the water::lil durk": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/45/b0/c745b05a-04ee-104e-1c32-a3861d1ec0e6/602507370848.jpg/600x600bb.jpg",
@@ -4135,6 +4185,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/fd/22/65fd22e0-a613-c801-3ad7-ae9cb7d25b27/mzaf_16617379540209185913.plus.aac.p.m4a",
       "album": "Is This Heaven? - EP"
     },
+    "somewhere only we know::lily allen": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/7b/be/eb7bbef5-dfac-c043-c1e0-1c6f3770baa5/825646350285.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/3e/43/ca3e43cd-cd88-734e-2774-4a3e536c41dd/mzaf_14976372995158651352.plus.aac.p.m4a",
+      "album": "Somewhere Only We Know - Single"
+    },
     "sorry i m here for someone else::benson boone": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/0e/46/8b0e463a-8b5a-d0be-7de2-5b2d3f785976/054391235039.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/28/17/8928177d-5187-5921-a152-4c44146c7a86/mzaf_11947937332929701561.plus.aac.p.m4a",
@@ -4302,7 +4357,7 @@
     },
     "sum 2 prove::lil baby": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/97/3a/70973a36-b897-e20e-4698-c05d4f5ee24f/20UMGIM30253.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/47/f5/4747f507-ad40-e228-f550-3511b5c3c8b6/mzaf_17240655843742556761.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/f2/53/87f25377-bb81-bcfa-2d2b-fa3713b3a666/mzaf_12953726527852008086.plus.aac.p.m4a",
       "album": "My Turn (Deluxe)"
     },
     "summer crush::hellmerry": {
@@ -5176,6 +5231,11 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/33/40/62334080-6129-4d0c-086b-921cc956cb7a/196872090895.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/f6/be/14f6bec3-f232-2211-042c-743d933c9c02/mzaf_7434264055963505924.plus.aac.p.m4a",
       "album": "hungover"
+    },
+    "you make it feel like christmas feat blake shelton::gwen stefani": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a1/89/5d/a1895dd5-f61e-e14e-b7b2-c1c4aa434934/20UMGIM91349.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/6d/e1/0e6de1fd-c0fc-344c-86bb-7dd54709f90e/mzaf_10137827540661847216.plus.aac.p.m4a",
+      "album": "You Make It Feel Like Christmas (Deluxe Edition - 2020)"
     },
     "you me time::ella langley": {
       "image_url": "https://cdn-images.dzcdn.net/images/cover/b1bde069e57968a190b0506aef2b6e3e/1000x1000-000000-80-0-0.jpg",
