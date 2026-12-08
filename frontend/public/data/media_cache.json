@@ -240,9 +240,9 @@
       "album": "Being Funny In A Foreign Language"
     },
     "all i want for christmas is you::mariah carey": {
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/f7/bd/85f7bd5a-3fb7-0f96-63b4-3748ba0c6620/mzaf_9413092228872615739.plus.aac.p.m4a",
-      "album": "Christmas Hits"
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
+      "album": "Merry Christmas"
     },
     "all my partnas feat future::lil baby rylo rodriguez young thug": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/df/3c/a2df3c58-fbda-cc45-b349-bad967c1e7a8/26UM1IM31430.rgb.jpg/600x600bb.jpg",
@@ -343,6 +343,11 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
       "album": "AUJLA SZN 1 - EP"
+    },
+    "astragal sleep::arco": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/9d/42/7d9d4267-0ac9-2df0-5182-654992f74962/5059449364193.png/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/b0/c2/bcb0c220-c71b-a7a4-62ac-756201faffb2/mzaf_17197499600871449995.plus.aac.p.m4a",
+      "album": "Astragal"
     },
     "august::taylor swift": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ca/f3/67/caf367a5-2cf6-6b2e-a891-97dc57b19f08/20UMGIM64216.rgb.jpg/600x600bb.jpg",
@@ -1271,7 +1276,7 @@
     },
     "don t we::morgan wallen": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/f2/ad/84f2adc3-c2e2-5bd1-14a6-3ca9256326a3/mzaf_7493570463891681462.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/10/6a/76106a13-68d2-2e7b-700d-8ab29a74fc78/mzaf_2926224850016162793.plus.aac.p.m4a",
       "album": "I\u2019m The Problem"
     },
     "don t worry::drake": {
@@ -1558,7 +1563,7 @@
       "album": "The Real Me"
     },
     "feliz navidad::jos feliciano": {
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/100x99bb.jpg",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/d0/ba/f3d0ba5b-10d3-5c9c-1d08-c995412e0ff8/mzaf_9340026112499486674.plus.aac.p.m4a",
       "album": "Feliz Navidad"
     },
@@ -1668,8 +1673,8 @@
     },
     "freestyle::lil baby": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/22/ee/8322ee4c-fc37-8521-aebd-0ed37635ad67/mzaf_11787025346566964813.plus.aac.p.m4a",
-      "album": "Decided 2"
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/2e/9b/e52e9bd5-761a-8665-542b-c7391e5c0f6c/mzaf_17420079795001025422.plus.aac.p.m4a",
+      "album": "Too Hard"
     },
     "from the back::lil baby": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/df/3c/a2df3c58-fbda-cc45-b349-bad967c1e7a8/26UM1IM31430.rgb.jpg/600x600bb.jpg",
@@ -2173,7 +2178,7 @@
     },
     "i m dat n a::future": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/ed/45/93ed45d1-a6cc-0f96-ee73-965e4b164ebb/mzaf_16265190470817442671.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/40/0b/c8400bc1-1a56-56f0-ef19-0958f6ce510a/mzaf_9365424036238205362.plus.aac.p.m4a",
       "album": "I NEVER LIKED YOU"
     },
     "i m spent::drake featuring loe shimmy": {
@@ -2281,7 +2286,7 @@
     },
     "in a minute::lil baby": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/f6/56/bbf6566c-7137-0484-be0b-8bc05283e99f/mzaf_1914219810054297365.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/02/e7/4602e7c2-6148-3322-0d7c-18ccdd4c1280/mzaf_4712580640846029656.plus.aac.p.m4a",
       "album": "It's Only Me"
     },
     "in my room::julia wolf": {
@@ -3023,7 +3028,7 @@
       "album": "COCOON"
     },
     "mistletoe::justin bieber": {
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/85/ba/7785ba39-53ec-6d33-cdc1-ee0ee86c49cf/11UMGIM34121.rgb.jpg/600x600bb.jpg",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/b9/49/71b9493c-57d3-c2dc-0ef0-d38417d7e937/11UMGIM34123.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/38/8f/80388fe0-4216-8c97-7418-6f7bc3f99dff/mzaf_169641992222543390.plus.aac.p.m4a",
       "album": "Under The Mistletoe (Deluxe Edition)"
     },
@@ -3106,6 +3111,11 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/01/7a/2a/017a2a72-f5b5-d6d9-b6f7-4bea6322dc3b/24UMGIM07228.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/33/57/743357be-0c0b-b9cb-fe79-4bf0dc362af9/mzaf_13754515966864040954.plus.aac.p.m4a",
       "album": "Murder On The Dancefloor (Edits)"
+    },
+    "music all over her body::finn askew": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/59/e7/ce59e7d1-d300-a6ba-4b51-9c9c12f2bde9/5064089336592.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/f2/5d/8ff25d54-9c16-f025-dbc3-a6c4cf7e79ac/mzaf_6537853683271858199.plus.aac.p.m4a",
+      "album": "Music All Over Her Body - Single"
     },
     "my body isn t ready orchestral version from sound city::sombr": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/05/c2/9805c254-8c52-d32b-b6cb-2412221dd9bc/054391205285.jpg/600x600bb.jpg",
@@ -4367,7 +4377,7 @@
     },
     "sum 2 prove::lil baby": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/97/3a/70973a36-b897-e20e-4698-c05d4f5ee24f/20UMGIM30253.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/f2/53/87f25377-bb81-bcfa-2d2b-fa3713b3a666/mzaf_12953726527852008086.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/47/f5/4747f507-ad40-e228-f550-3511b5c3c8b6/mzaf_17240655843742556761.plus.aac.p.m4a",
       "album": "My Turn (Deluxe)"
     },
     "summer crush::hellmerry": {
@@ -4920,6 +4930,11 @@
     "vogue feat fka twigs tame impala::don toliver": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/39/a9/3039a9e3-4e8c-d9d0-92f0-a9e137b89591/mzaf_7466122496032558816.plus.aac.p.m4a",
+      "album": "NITROUS"
+    },
+    "vogue feat tame impala fka twigs::don toliver": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/3e/c1/0f3ec178-a800-8770-1321-42c12bbec400/075679541666.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/2c/22/bd2c2253-5fe5-67c8-d7ad-976d1ce609b9/mzaf_254836272411468971.plus.aac.p.m4a",
       "album": "NITROUS"
     },
     "wait for u feat drake tems::future": {
