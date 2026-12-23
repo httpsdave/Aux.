@@ -668,6 +668,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/54/19/10541911-f19c-7899-645c-31348dfd80d9/mzaf_2375400625891998116.plus.aac.p.m4a",
       "album": "Elvis' Christmas Album"
     },
+    "blue christmas::elvis presley kane brown": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/c8/26/29c8265f-2698-f016-85f6-c3b3702a7dcd/196871523370.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/64/8d/e2648d69-e574-e844-aee1-57581dc6074c/mzaf_209846911074560755.plus.aac.p.m4a",
+      "album": "Blue Christmas - Single"
+    },
     "blue moon::zara larsson": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/1d/2d/fb1d2d1c-0f79-53ad-ab9b-ac20918b5856/196873177199.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/d0/98/aad098e2-0676-fb5e-b904-450c36f669ee/mzaf_9834422766836628222.plus.aac.p.m4a",
@@ -3737,7 +3742,7 @@
     },
     "past life live from the eternal sunshine tour::ariana grande": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/80/7e/44807e97-c67b-448c-933c-65d5b4b974b6/mzaf_15326482593211723284.plus.aac.p.m4a",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/52/42/f952428c-0fc3-711f-935f-53f813f4b0b5/mzaf_9617911063006837912.plus.aac.p.m4a",
       "album": "the eternal sunshine tour live"
     },
     "past life::ariana grande": {
