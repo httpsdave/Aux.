@@ -1,25 +1,13 @@
 {
   "source_chart": "philippines-songs",
-  "resolved_chart_date": "2026-12-30",
+  "resolved_chart_date": "2026-12-31",
   "dates": [
-    "2026-12-30"
+    "2026-12-31"
   ],
   "entries": [
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 1,
-      "title": "Ako ang bagyo",
-      "artist": "SHEAN",
-      "album": "Ako ang bagyo - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/35/ca/5835cacb-befb-95f1-996c-589dd0c7f600/708208081837_cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/e2/99/3ce29934-f93b-fcb5-6028-888e47448aea/mzaf_10778185131080637804.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 2,
       "title": "Alice",
       "artist": "Gdee",
       "album": "Alice - Single",
@@ -30,7 +18,19 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 2,
+      "title": "Ako ang bagyo",
+      "artist": "SHEAN",
+      "album": "Ako ang bagyo - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/35/ca/5835cacb-befb-95f1-996c-589dd0c7f600/708208081837_cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/e2/99/3ce29934-f93b-fcb5-6028-888e47448aea/mzaf_10778185131080637804.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 3,
       "title": "Na Para Bang",
       "artist": "Mariah Deborah",
@@ -42,7 +42,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 4,
       "title": "ULTI AGAD",
       "artist": "Grizzy Bub",
@@ -54,7 +54,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 5,
       "title": "Summer Crush",
       "artist": "HELLMERRY",
@@ -66,7 +66,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 6,
       "title": "Alabang",
       "artist": "RAPROJECT SIX",
@@ -78,7 +78,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 7,
       "title": "the cure",
       "artist": "Olivia Rodrigo",
@@ -90,7 +90,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 8,
       "title": "Babydoll",
       "artist": "Jamie Miller",
@@ -102,32 +102,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 9,
-      "title": "Weng Weng (feat. Gaspari)",
-      "artist": "Uncle Dags",
-      "album": "Weng Weng (feat. Gaspari) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/63/5d/ca635d78-a07a-182d-dd40-41d8b00471f6/477153.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/52/ab/6152abef-43a4-8444-a3b3-4ef18fb75eca/mzaf_1234636295150271524.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 10,
-      "title": "Libu-Libong Buwan (Uuwian)",
-      "artist": "Kyle Raphael",
-      "album": "Libu-Libong Buwan (Uuwian) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/84/69/c984693d-7dbc-37ce-9edb-dfdc21bc05f5/cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e5/45/3fe54503-3551-d7a6-24fb-d769fa5a7f01/mzaf_14482985696911553284.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 11,
       "title": "Ain't In LA",
       "artist": "AD\u00c9LA",
       "album": "PRIMA",
@@ -138,20 +114,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 12,
-      "title": "Baby 123 (feat. MADAM SAUCE)",
-      "artist": "RAPROJECT SIX",
-      "album": "Baby 123 (feat. MADAM SAUCE) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/0c/a2/5e0ca2d2-aaaa-3e57-837b-145a96097e73/885288675238.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/60/d2/2660d259-f930-defb-e1ad-a9a85071970e/mzaf_12753598871799320321.plus.aac.p.m4a",
+      "chart_date": "2026-12-31",
+      "rank": 10,
+      "title": "Weng Weng (feat. Gaspari)",
+      "artist": "Uncle Dags",
+      "album": "Weng Weng (feat. Gaspari) - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/63/5d/ca635d78-a07a-182d-dd40-41d8b00471f6/477153.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/52/ab/6152abef-43a4-8444-a3b3-4ef18fb75eca/mzaf_1234636295150271524.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 13,
+      "chart_date": "2026-12-31",
+      "rank": 11,
       "title": "Shuloks",
       "artist": "RAPROJECT SIX",
       "album": "Shuloks - Single",
@@ -162,7 +138,31 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 12,
+      "title": "Libu-Libong Buwan (Uuwian)",
+      "artist": "Kyle Raphael",
+      "album": "Libu-Libong Buwan (Uuwian) - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/84/69/c984693d-7dbc-37ce-9edb-dfdc21bc05f5/cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e5/45/3fe54503-3551-d7a6-24fb-d769fa5a7f01/mzaf_14482985696911553284.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 13,
+      "title": "Baby 123 (feat. MADAM SAUCE)",
+      "artist": "RAPROJECT SIX",
+      "album": "Baby 123 (feat. MADAM SAUCE) - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/0c/a2/5e0ca2d2-aaaa-3e57-837b-145a96097e73/885288675238.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/60/d2/2660d259-f930-defb-e1ad-a9a85071970e/mzaf_12753598871799320321.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 14,
       "title": "Multo",
       "artist": "Cup of Joe",
@@ -174,7 +174,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 15,
       "title": "Kalapastangan",
       "artist": "fitterkarma",
@@ -186,7 +186,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 16,
       "title": "Panaginip",
       "artist": "nicole",
@@ -198,7 +198,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 17,
       "title": "Mahal Magmahal",
       "artist": "Esremborak",
@@ -210,7 +210,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 18,
       "title": "Eyes Can't Lie",
       "artist": "RAPROJECT SIX",
@@ -222,7 +222,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 19,
       "title": "Hong Kong (feat. \u738b\u83f2\u5b63\u5019\u98a8)",
       "artist": "The Weeknd",
@@ -234,7 +234,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 20,
       "title": "Stop The Wedding!",
       "artist": "Ashe",
@@ -246,7 +246,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 21,
       "title": "Since Day One (feat. Flow G)",
       "artist": "Skusta Clee",
@@ -258,20 +258,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 22,
-      "title": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
-      "artist": "SIENNA SPIRO",
-      "album": "The End Of The World (From \u201cAvengers: Doomsday\u201d) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/bf/58/cbbf5840-b758-398d-c29d-b1b3b7e62004/mzaf_10577828637010207610.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 23,
       "title": "stupid song",
       "artist": "Olivia Rodrigo",
       "album": "you seem pretty sad for a girl so in love",
@@ -282,20 +270,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 24,
-      "title": "Pag-Ibig ay Kanibalismo II",
-      "artist": "fitterkarma",
-      "album": "Pag-Ibig ay Kanibalismo II - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/e2/a6/f3e2a6b6-8458-91da-e386-89cef5a8307f/0.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/19/63/77196383-8a9a-dfed-eaa9-d22b1609aa81/mzaf_12360023425251526071.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 25,
+      "chart_date": "2026-12-31",
+      "rank": 23,
       "title": "Nicole Kidman",
       "artist": "AD\u00c9LA",
       "album": "PRIMA",
@@ -306,7 +282,31 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 24,
+      "title": "The End Of The World (From \u201cAvengers: Doomsday\u201d)",
+      "artist": "SIENNA SPIRO",
+      "album": "The End Of The World (From \u201cAvengers: Doomsday\u201d) - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/bf/58/cbbf5840-b758-398d-c29d-b1b3b7e62004/mzaf_10577828637010207610.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 25,
+      "title": "Pag-Ibig ay Kanibalismo II",
+      "artist": "fitterkarma",
+      "album": "Pag-Ibig ay Kanibalismo II - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/e2/a6/f3e2a6b6-8458-91da-e386-89cef5a8307f/0.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/19/63/77196383-8a9a-dfed-eaa9-d22b1609aa81/mzaf_12360023425251526071.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 26,
       "title": "Buenos Dias (feat. Fern.)",
       "artist": "Uncle Dags",
@@ -318,20 +318,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 27,
-      "title": "Totoong tayo",
-      "artist": "Jin DC",
-      "album": "Totoong tayo - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/40/f2/3140f2d7-79f5-ef9a-eb9a-a097b27ad3ef/5063992655325.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/4c/e3/534ce3b5-8e3e-5849-5adb-0cc0549f7b7c/mzaf_3086558156272219794.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 28,
       "title": "So Easy (To Fall In Love)",
       "artist": "Olivia Dean",
       "album": "The Art of Loving",
@@ -342,8 +330,32 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 28,
+      "title": "Totoong tayo",
+      "artist": "Jin DC",
+      "album": "Totoong tayo - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/40/f2/3140f2d7-79f5-ef9a-eb9a-a097b27ad3ef/5063992655325.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/4c/e3/534ce3b5-8e3e-5849-5adb-0cc0549f7b7c/mzaf_3086558156272219794.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 29,
+      "title": "Rosas (feat. Skusta Clee)",
+      "artist": "Yuridope",
+      "album": "Rosas",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/34/54/4e345432-be1a-fc4a-59fc-57379652d03d/859726119745_cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/65/d1/c965d11a-4547-8f53-71a5-4428713cdc14/mzaf_1965281101147923934.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 30,
       "title": "Stuck",
       "artist": "LANY",
       "album": "Soft",
@@ -354,19 +366,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 30,
-      "title": "Chinay",
-      "artist": "La Mave",
-      "album": "Chinay - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/6a/ee/fb6aeecf-a180-ca3e-739e-217832b86f81/5063778844417_cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b1/9a/f1b19ace-ace3-efd8-be75-a8282347480f/mzaf_5300058775233768972.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 31,
       "title": "ICED COFFEE O MANGO SHAKE",
       "artist": "Hev Abi",
@@ -378,32 +378,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 32,
-      "title": "Rosas (feat. Skusta Clee)",
-      "artist": "Yuridope",
-      "album": "Rosas",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/34/54/4e345432-be1a-fc4a-59fc-57379652d03d/859726119745_cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/65/d1/c965d11a-4547-8f53-71a5-4428713cdc14/mzaf_1965281101147923934.plus.aac.p.m4a",
+      "title": "Chinay",
+      "artist": "La Mave",
+      "album": "Chinay - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/6a/ee/fb6aeecf-a180-ca3e-739e-217832b86f81/5063778844417_cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b1/9a/f1b19ace-ace3-efd8-be75-a8282347480f/mzaf_5300058775233768972.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 33,
-      "title": "drop dead",
-      "artist": "Olivia Rodrigo",
-      "album": "you seem pretty sad for a girl so in love",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/57/ad/8957adf6-1862-4e4e-bcb5-810d6cf79cc4/mzaf_7752581374620577831.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 34,
       "title": "Man I Need",
       "artist": "Olivia Dean",
       "album": "The Art of Loving",
@@ -414,44 +402,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 34,
+      "title": "drop dead",
+      "artist": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/57/ad/8957adf6-1862-4e4e-bcb5-810d6cf79cc4/mzaf_7752581374620577831.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 35,
-      "title": "Sa Susunod Na Lang",
-      "artist": "PdL, Skusta Clee & Yuri",
-      "album": "Sa Susunod Na Lang - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/13/0f/7a130fea-3709-ae79-71ce-9e15af319754/859728821509_cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/55/90/d055907c-de24-672d-a66f-29c789e624d0/mzaf_3963482612066666620.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 36,
-      "title": "supernatural",
-      "artist": "Ariana Grande",
-      "album": "eternal sunshine",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/fe/a1/34fea184-6d20-3f50-b4ce-5e1501c1c5ab/24UMGIM00198.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/ee/f4/edeef415-bda6-bb41-fe0f-16a29d2b378b/mzaf_5043663649141683129.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 37,
-      "title": "TMA",
-      "artist": "groundZERO Records, Tyler, Primera & ODP",
-      "album": "TMA - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/d9/29/1cd92973-8644-f3ce-b1a8-33172c21b31a/cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/99/1e/02991e03-6a16-1074-c9aa-75970ff0d09a/mzaf_9260652961475193521.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 38,
       "title": "BUMPIN (feat. Muddy2Oppy)",
       "artist": "SuaveRenzo",
       "album": "BUMPIN (feat. Muddy2Oppy) - Single",
@@ -462,7 +426,43 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 36,
+      "title": "TMA",
+      "artist": "groundZERO Records, Tyler, Primera & ODP",
+      "album": "TMA - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/d9/29/1cd92973-8644-f3ce-b1a8-33172c21b31a/cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/99/1e/02991e03-6a16-1074-c9aa-75970ff0d09a/mzaf_9260652961475193521.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 37,
+      "title": "supernatural",
+      "artist": "Ariana Grande",
+      "album": "eternal sunshine",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/fe/a1/34fea184-6d20-3f50-b4ce-5e1501c1c5ab/24UMGIM00198.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/ee/f4/edeef415-bda6-bb41-fe0f-16a29d2b378b/mzaf_5043663649141683129.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 38,
+      "title": "Sa Susunod Na Lang",
+      "artist": "PdL, Skusta Clee & Yuri",
+      "album": "Sa Susunod Na Lang - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/13/0f/7a130fea-3709-ae79-71ce-9e15af319754/859728821509_cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/55/90/d055907c-de24-672d-a66f-29c789e624d0/mzaf_3963482612066666620.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 39,
       "title": "thank u, next",
       "artist": "Ariana Grande",
@@ -474,19 +474,19 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 40,
       "title": "Into You",
       "artist": "Ariana Grande",
-      "album": "Dangerous Woman (Bonus Tracks Edition)",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/40/14/6e401443-8c15-2f21-4d2c-effe972c3838/16UMGIM30042.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/eb/3d/afeb3dfa-4409-fa70-fc60-45aa76dd1b56/mzaf_13008636163254708650.plus.aac.p.m4a",
+      "album": "Dangerous Woman (Video Album)",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/70/0f/3f700f55-1c91-c890-8cb7-b8886f87b7f6/16UMGIM30042.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f4/8f/e5f48f1b-ddc9-0c4c-5e15-94da4bef0d3f/mzaf_9147219823908813446.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 41,
       "title": "Risk It All",
       "artist": "Bruno Mars",
@@ -498,7 +498,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 42,
       "title": "XXL",
       "artist": "LANY",
@@ -510,8 +510,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 43,
+      "title": "hate that i made you love me",
+      "artist": "Ariana Grande",
+      "album": "petal",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/41/f3/0241f307-2ec2-f817-3953-78df5f80f63d/mzaf_525670659940588152.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 44,
       "title": "Stuck with U",
       "artist": "Ariana Grande & Justin Bieber",
       "album": "Stuck with U - Single",
@@ -522,19 +534,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 44,
-      "title": "MATIKAS (feat. Smugglaz, Icetizy & Uncle Dags)",
-      "artist": "Gat Putch",
-      "album": "MATIKAS (feat. Smugglaz, Icetizy & Uncle Dags) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/9f/32/639f32d7-26d3-807d-36ee-aeaffb975f9d/456378.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/ee/a9/37eea96c-a1ce-55e0-b867-94993c6657c4/mzaf_6547261005224843065.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 45,
       "title": "7 rings",
       "artist": "Ariana Grande",
@@ -546,7 +546,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 46,
       "title": "Walang Alam",
       "artist": "Hev Abi",
@@ -558,19 +558,19 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 47,
-      "title": "hate that i made you love me",
-      "artist": "Ariana Grande",
-      "album": "petal",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/e6/82/7ee682bd-1b17-6adc-be63-b5af1bdff369/26UMGIM51126.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/41/f3/0241f307-2ec2-f817-3953-78df5f80f63d/mzaf_525670659940588152.plus.aac.p.m4a",
+      "title": "MATIKAS (feat. Smugglaz, Icetizy & Uncle Dags)",
+      "artist": "Gat Putch",
+      "album": "MATIKAS (feat. Smugglaz, Icetizy & Uncle Dags) - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/9f/32/639f32d7-26d3-807d-36ee-aeaffb975f9d/456378.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/ee/a9/37eea96c-a1ce-55e0-b867-94993c6657c4/mzaf_6547261005224843065.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 48,
       "title": "Closer",
       "artist": "GEHLEE",
@@ -582,19 +582,19 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 49,
-      "title": "Alam Mo Ba Girl",
-      "artist": "Hev Abi",
-      "album": "Kung Alam Mo Lang",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/df/7a/b2df7a06-ea3a-b74a-911d-0b333a006573/cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/ae/c5/ccaec5c2-d0ae-37a2-9c34-0cbcc3f1fd93/mzaf_7156709528723257047.plus.aac.p.m4a",
+      "title": "A Couple Minutes",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/86/aa/c386aa57-9cd9-42d5-8406-7e805c33119e/mzaf_15443155590438636047.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 50,
       "title": "Alam Ko Na (feat. Just Hush & Third Flo')",
       "artist": "DEN\u0232",
@@ -606,20 +606,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 51,
-      "title": "1990",
-      "artist": "Uncle Dags",
-      "album": "1990 - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/57/79/1357794e-6781-f39f-82e7-d82d88185563/426149.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b4/e5/08b4e593-47f7-9195-a64e-ecb18213c9e8/mzaf_17997219947027118570.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 52,
       "title": "kahel na langit",
       "artist": "Maki",
       "album": "kahel na langit - Single",
@@ -630,80 +618,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 52,
+      "title": "Alam Mo Ba Girl",
+      "artist": "Hev Abi",
+      "album": "Kung Alam Mo Lang",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/df/7a/b2df7a06-ea3a-b74a-911d-0b333a006573/cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/ae/c5/ccaec5c2-d0ae-37a2-9c34-0cbcc3f1fd93/mzaf_7156709528723257047.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 53,
-      "title": "A Couple Minutes",
-      "artist": "Olivia Dean",
-      "album": "The Art of Loving",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/86/aa/c386aa57-9cd9-42d5-8406-7e805c33119e/mzaf_15443155590438636047.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 54,
-      "title": "Ayoko Maging Kaibigan",
-      "artist": "kiddotin",
-      "album": "Ayoko Maging Kaibigan - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/a4/76/41a476c9-b519-c556-46c2-b1c71224db4c/cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/e3/74/b3e374e2-b35d-091d-e60d-e6864e2f8fa4/mzaf_3094026328994745477.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 55,
-      "title": "Beauty and a Beat (feat. Nicki Minaj)",
-      "artist": "Justin Bieber",
-      "album": "Believe (Deluxe Edition)",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/b4/da/eab4da01-c422-c640-1ac3-97d746c5871c/mzaf_12363686639555987211.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 56,
-      "title": "positions",
-      "artist": "Ariana Grande",
-      "album": "Positions",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/c0/ce/e5c0ce05-4281-dd8e-6a93-86de7cf45621/20UMGIM94964.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/ab/17/f9ab1783-40e7-adb1-af16-7714dbf1b6a2/mzaf_1512992768776952922.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 57,
-      "title": "About You",
-      "artist": "The 1975",
-      "album": "Being Funny In A Foreign Language",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c7/98/1fc7988e-0a39-5724-1390-e45246250e24/198704825934_Cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/8c/64/d08c6440-e727-10ab-589c-e36d5afea47e/mzaf_15879604028025493401.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 58,
-      "title": "Halik Sobrang Diin Pt. 2 (feat. Louie Grammz & Mi'Kel)",
-      "artist": "Gat Putch",
-      "album": "Halik Sobrang Diin Pt. 2 (feat. Louie Grammz & Mi'Kel) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/e9/e1/f0e9e171-e861-f053-793b-832709f2b651/415152.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/fc/a7/ccfca752-1758-f29b-9005-94567c80c034/mzaf_13512617528930003275.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 59,
       "title": "Dito Ang Tingin",
       "artist": "Grizzy Bub",
       "album": "Dito Ang Tingin - Single",
@@ -714,7 +642,79 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 54,
+      "title": "Beauty and a Beat (feat. Nicki Minaj)",
+      "artist": "Justin Bieber",
+      "album": "Believe (Deluxe Edition)",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/b4/da/eab4da01-c422-c640-1ac3-97d746c5871c/mzaf_12363686639555987211.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 55,
+      "title": "1990",
+      "artist": "Uncle Dags",
+      "album": "1990 - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/57/79/1357794e-6781-f39f-82e7-d82d88185563/426149.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b4/e5/08b4e593-47f7-9195-a64e-ecb18213c9e8/mzaf_17997219947027118570.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 56,
+      "title": "Ayoko Maging Kaibigan",
+      "artist": "kiddotin",
+      "album": "Ayoko Maging Kaibigan - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/a4/76/41a476c9-b519-c556-46c2-b1c71224db4c/cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/e3/74/b3e374e2-b35d-091d-e60d-e6864e2f8fa4/mzaf_3094026328994745477.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 57,
+      "title": "positions",
+      "artist": "Ariana Grande",
+      "album": "Positions",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/c0/ce/e5c0ce05-4281-dd8e-6a93-86de7cf45621/20UMGIM94964.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/ab/17/f9ab1783-40e7-adb1-af16-7714dbf1b6a2/mzaf_1512992768776952922.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 58,
+      "title": "Opalite",
+      "artist": "Taylor Swift",
+      "album": "The Life of a Showgirl",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/46/e0/2d46e0bc-8ab9-85dd-4b56-ee6951351034/25UM1IM19577.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/90/1e/35901e68-c09f-8a35-061c-af689531cb50/mzaf_18247119242511586270.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 59,
+      "title": "Kiss It Better",
+      "artist": "Rihanna",
+      "album": "ANTI (Deluxe)",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e9/60/11e9600c-7f3a-424b-1643-97c69f7e8067/16UMGIM03373.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/d3/92/1dd39245-ec61-4b4a-732a-bcdc895669d7/mzaf_3828306985220739670.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 60,
       "title": "deja vu",
       "artist": "Olivia Rodrigo",
@@ -726,7 +726,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 61,
       "title": "back to friends",
       "artist": "sombr",
@@ -738,32 +738,44 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 62,
-      "title": "Opalite",
-      "artist": "Taylor Swift",
-      "album": "The Life of a Showgirl",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/46/e0/2d46e0bc-8ab9-85dd-4b56-ee6951351034/25UM1IM19577.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/90/1e/35901e68-c09f-8a35-061c-af689531cb50/mzaf_18247119242511586270.plus.aac.p.m4a",
+      "title": "Halik Sobrang Diin Pt. 2 (feat. Louie Grammz & Mi'Kel)",
+      "artist": "Gat Putch",
+      "album": "Halik Sobrang Diin Pt. 2 (feat. Louie Grammz & Mi'Kel) - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/e9/e1/f0e9e171-e861-f053-793b-832709f2b651/415152.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/fc/a7/ccfca752-1758-f29b-9005-94567c80c034/mzaf_13512617528930003275.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 63,
-      "title": "Kiss It Better",
-      "artist": "Rihanna",
-      "album": "ANTI (Deluxe)",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e9/60/11e9600c-7f3a-424b-1643-97c69f7e8067/16UMGIM03373.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/d3/92/1dd39245-ec61-4b4a-732a-bcdc895669d7/mzaf_3828306985220739670.plus.aac.p.m4a",
+      "title": "About You",
+      "artist": "The 1975",
+      "album": "Being Funny In A Foreign Language",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c7/98/1fc7988e-0a39-5724-1390-e45246250e24/198704825934_Cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/8c/64/d08c6440-e727-10ab-589c-e36d5afea47e/mzaf_15879604028025493401.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 64,
+      "title": "party 4 u",
+      "artist": "Charli xcx",
+      "album": "how i'm feeling now",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/5c/e9/1a5ce93c-aef4-6667-b7d1-7162203e1c39/190295229993.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/56/59/ad565928-39e7-e838-fe53-d802ed43028f/mzaf_6890154135250520322.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 65,
       "title": "no tears left to cry",
       "artist": "Ariana Grande",
       "album": "sweetener (Bonus Videos Edition)",
@@ -774,8 +786,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 65,
+      "chart_date": "2026-12-31",
+      "rank": 66,
       "title": "Housewife",
       "artist": "Tate McRae",
       "album": "Housewife - Single",
@@ -786,19 +798,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 66,
-      "title": "34+35",
-      "artist": "Ariana Grande",
-      "album": "Positions",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/c0/ce/e5c0ce05-4281-dd8e-6a93-86de7cf45621/20UMGIM94964.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/21/ec/aa21ec0f-0dd3-cb9a-cf37-4d47fc69158b/mzaf_7411788221127065708.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 67,
       "title": "Fortnight (feat. Post Malone)",
       "artist": "Taylor Swift",
@@ -810,20 +810,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 68,
-      "title": "party 4 u",
-      "artist": "Charli xcx",
-      "album": "how i'm feeling now",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/5c/e9/1a5ce93c-aef4-6667-b7d1-7162203e1c39/190295229993.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/56/59/ad565928-39e7-e838-fe53-d802ed43028f/mzaf_6890154135250520322.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 69,
       "title": "The Fate of Ophelia",
       "artist": "Taylor Swift",
       "album": "The Life of a Showgirl",
@@ -834,19 +822,31 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 70,
-      "title": "Cruel Summer",
-      "artist": "Taylor Swift",
-      "album": "Lover",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/af/81/44af8168-9609-1b85-5048-ada08dceacf3/mzaf_1341699644335558812.plus.aac.p.m4a",
+      "chart_date": "2026-12-31",
+      "rank": 69,
+      "title": "Snooze",
+      "artist": "SZA",
+      "album": "SOS",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/a7/8e/5ca78e4e-245f-5021-858c-45a8057eb296/mzaf_4277583948632043282.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 70,
+      "title": "34+35",
+      "artist": "Ariana Grande",
+      "album": "Positions",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/c0/ce/e5c0ce05-4281-dd8e-6a93-86de7cf45621/20UMGIM94964.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/21/ec/aa21ec0f-0dd3-cb9a-cf37-4d47fc69158b/mzaf_7411788221127065708.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 71,
       "title": "DAISIES",
       "artist": "Justin Bieber",
@@ -858,19 +858,19 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 72,
-      "title": "Snooze",
-      "artist": "SZA",
-      "album": "SOS",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/3b/a9/bd3ba9fb-9609-144f-bcfe-ead67b5f6ab3/196589564931.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/a7/8e/5ca78e4e-245f-5021-858c-45a8057eb296/mzaf_4277583948632043282.plus.aac.p.m4a",
+      "title": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "album": "Lover",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/af/81/44af8168-9609-1b85-5048-ada08dceacf3/mzaf_1341699644335558812.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 73,
       "title": "Pahina",
       "artist": "Cup of Joe",
@@ -882,20 +882,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 74,
-      "title": "City Girl",
-      "artist": "Shanti Dope",
-      "album": "City Girl - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/16/0a/51/160a5139-267e-70dc-adbd-2e79eda767e2/3617053076387_Cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/1c/67/461c6774-97af-3f14-8722-da6447b8e52e/mzaf_16775340968869269298.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 75,
       "title": "Guilty as Sin?",
       "artist": "Taylor Swift",
       "album": "THE TORTURED POETS DEPARTMENT: THE ANTHOLOGY",
@@ -906,20 +894,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 76,
-      "title": "Ipagdadamot Kita (feat. CK YG)",
-      "artist": "OLG Zak, Realest Cram & Nateman",
-      "album": "Ipagdadamot Kita (feat. CK YG) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/b3/41/deb341ae-2618-07ba-6341-8ae132476d1b/cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/91/a9/5891a918-6d3d-bd85-f6b8-6e8a9f08c8b5/mzaf_16799307680374035037.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 77,
+      "chart_date": "2026-12-31",
+      "rank": 75,
       "title": "Dominga",
       "artist": "Nateman & La Mave",
       "album": "Dominga - Single",
@@ -930,8 +906,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 78,
+      "chart_date": "2026-12-31",
+      "rank": 76,
+      "title": "City Girl",
+      "artist": "Shanti Dope",
+      "album": "City Girl - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/16/0a/51/160a5139-267e-70dc-adbd-2e79eda767e2/3617053076387_Cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/1c/67/461c6774-97af-3f14-8722-da6447b8e52e/mzaf_16775340968869269298.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 77,
       "title": "What Do You Mean?",
       "artist": "Justin Bieber",
       "album": "Purpose (Deluxe)",
@@ -942,32 +930,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 78,
+      "title": "Kalimutan Ka",
+      "artist": "Skusta Clee",
+      "album": "Kalimutan Ka - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/b7/5e/a1b75ea7-1abe-a73a-eabe-4a2aa6e9bdf7/199282337598_cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/c0/92/76c092af-b75e-e2eb-3c40-3bf5ca13db98/mzaf_10379499578487582286.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 79,
-      "title": "past life",
-      "artist": "Ariana Grande",
-      "album": "eternal sunshine deluxe: brighter days ahead",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/2a/2d/142a2d3e-fb3a-e818-8c7b-6eeb92990084/25UMGIM42095.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/eb/7e/4beb7ea8-fd99-54bc-0e17-785b5edc0349/mzaf_17190154857679664305.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 80,
-      "title": "Bodybag (feat. Chello)",
-      "artist": "Uncle Dags",
-      "album": "Bodybag (feat. Chello) - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/3b/7d/373b7d30-78b7-d709-043f-c3bd264a403e/487684.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/00/54/5d00541b-a90c-66fe-f7b7-4e8c291dd540/mzaf_8189062996360808401.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 81,
       "title": "One Last Time",
       "artist": "Ariana Grande",
       "album": "My Everything (Bonus Tracks Edition)",
@@ -978,7 +954,31 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
+      "rank": 80,
+      "title": "Palayo Sa Mundo",
+      "artist": "Jolianne & Arthur Nery",
+      "album": "Palayo Sa Mundo - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/0e/d6/d90ed673-4b9b-ec9b-c83f-46d4f44d8aac/196873618128.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/89/39/62893902-0ee7-6ffa-2cc9-09eabd61a048/mzaf_10719159952878757077.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 81,
+      "title": "Bodybag (feat. Chello)",
+      "artist": "Uncle Dags",
+      "album": "Bodybag (feat. Chello) - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/3b/7d/373b7d30-78b7-d709-043f-c3bd264a403e/487684.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/00/54/5d00541b-a90c-66fe-f7b7-4e8c291dd540/mzaf_8189062996360808401.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
       "rank": 82,
       "title": "'Cause You Have To",
       "artist": "LANY",
@@ -990,8 +990,20 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 83,
+      "title": "past life",
+      "artist": "Ariana Grande",
+      "album": "eternal sunshine deluxe: brighter days ahead",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/2a/2d/142a2d3e-fb3a-e818-8c7b-6eeb92990084/25UMGIM42095.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/eb/7e/4beb7ea8-fd99-54bc-0e17-785b5edc0349/mzaf_17190154857679664305.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 84,
       "title": "Love Options",
       "artist": "BESTie",
       "album": "Mini Album Repackage",
@@ -1002,19 +1014,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 84,
-      "title": "Palayo Sa Mundo",
-      "artist": "Jolianne & Arthur Nery",
-      "album": "Palayo Sa Mundo - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/0e/d6/d90ed673-4b9b-ec9b-c83f-46d4f44d8aac/196873618128.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/89/39/62893902-0ee7-6ffa-2cc9-09eabd61a048/mzaf_10719159952878757077.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 85,
       "title": "Lover",
       "artist": "Taylor Swift",
@@ -1026,7 +1026,7 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 86,
       "title": "Manchild",
       "artist": "Sabrina Carpenter",
@@ -1038,44 +1038,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
+      "chart_date": "2026-12-31",
       "rank": 87,
-      "title": "Tequila Rose",
-      "artist": "HELLMERRY & Al James",
-      "album": "Tequila Rose - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/44/e9/82/44e98212-27cb-cb8f-b207-c4ec2a05d6bf/196871890304.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/e5/01/bfe50114-56fe-da8b-cd22-212b326653d4/mzaf_8068057962617574852.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 88,
-      "title": "Backburner",
-      "artist": "NIKI",
-      "album": "Nicole",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/b6/51/19b6510e-4edb-1bc5-1aff-9d21c889cdae/190296084300.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/1e/a5/c51ea563-dfc6-0508-ad36-bbf9989747db/mzaf_11876247892321410929.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 89,
-      "title": "Kalimutan Ka",
-      "artist": "Skusta Clee",
-      "album": "Kalimutan Ka - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/b7/5e/a1b75ea7-1abe-a73a-eabe-4a2aa6e9bdf7/199282337598_cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/c0/92/76c092af-b75e-e2eb-3c40-3bf5ca13db98/mzaf_10379499578487582286.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 90,
       "title": "My Day",
       "artist": "HELLMERRY",
       "album": "My Day - Single",
@@ -1086,8 +1050,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 91,
+      "chart_date": "2026-12-31",
+      "rank": 88,
       "title": "All Too Well (10 Minute Version) [Taylor's Version] [From The Vault]",
       "artist": "Taylor Swift",
       "album": "Red (Taylor\u2019s Version) [+ A Message from Taylor]",
@@ -1098,20 +1062,32 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 92,
-      "title": "Merry Christmas, Please Don't Call",
-      "artist": "Bleachers",
-      "album": "Merry Christmas, Please Don't Call - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/63/85/ce638513-9167-2a5c-2c4a-94b4c8f9f88f/198704216732_Cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/cd/e4/f9cde42f-cb75-0596-f412-627135b69c89/mzaf_10298030632271674528.plus.aac.p.m4a",
+      "chart_date": "2026-12-31",
+      "rank": 89,
+      "title": "Backburner",
+      "artist": "NIKI",
+      "album": "Nicole",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/b6/51/19b6510e-4edb-1bc5-1aff-9d21c889cdae/190296084300.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/1e/a5/c51ea563-dfc6-0508-ad36-bbf9989747db/mzaf_11876247892321410929.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 93,
+      "chart_date": "2026-12-31",
+      "rank": 90,
+      "title": "Tequila Rose",
+      "artist": "HELLMERRY & Al James",
+      "album": "Tequila Rose - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/44/e9/82/44e98212-27cb-cb8f-b207-c4ec2a05d6bf/196871890304.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/e5/01/bfe50114-56fe-da8b-cd22-212b326653d4/mzaf_8068057962617574852.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 91,
       "title": "Please Please Please",
       "artist": "Sabrina Carpenter",
       "album": "Short n' Sweet",
@@ -1122,44 +1098,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 94,
-      "title": "traitor",
-      "artist": "Olivia Rodrigo",
-      "album": "SOUR",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/ae/6c/4fae6c93-6bb3-d320-00bf-f32310705b3f/mzaf_16796881619991035581.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 95,
-      "title": "drivers license",
-      "artist": "Olivia Rodrigo",
-      "album": "drivers license - Single",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f0/19/d6/f019d61e-6bd3-d936-1214-22b732083ef0/20UM1IM14285.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/89/cc/4389cc12-f84c-e141-cd95-f63ee8cfa471/mzaf_16710631619783821165.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 96,
-      "title": "past life (live from the eternal sunshine tour)",
-      "artist": "Ariana Grande",
-      "album": "the eternal sunshine tour live",
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/52/42/f952428c-0fc3-711f-935f-53f813f4b0b5/mzaf_9617911063006837912.plus.aac.p.m4a",
-      "weeks_on_chart": null,
-      "peak_position": null,
-      "last_week_position": null
-    },
-    {
-      "chart_date": "2026-12-30",
-      "rank": 97,
+      "chart_date": "2026-12-31",
+      "rank": 92,
       "title": "Tahanan",
       "artist": "El Manu",
       "album": "Tahanan - Single",
@@ -1170,8 +1110,8 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 98,
+      "chart_date": "2026-12-31",
+      "rank": 93,
       "title": "Die On This Hill",
       "artist": "SIENNA SPIRO",
       "album": "Die On This Hill - Single",
@@ -1182,8 +1122,32 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 99,
+      "chart_date": "2026-12-31",
+      "rank": 94,
+      "title": "drivers license",
+      "artist": "Olivia Rodrigo",
+      "album": "drivers license - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f0/19/d6/f019d61e-6bd3-d936-1214-22b732083ef0/20UM1IM14285.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/89/cc/4389cc12-f84c-e141-cd95-f63ee8cfa471/mzaf_16710631619783821165.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 95,
+      "title": "traitor",
+      "artist": "Olivia Rodrigo",
+      "album": "SOUR",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/ae/6c/4fae6c93-6bb3-d320-00bf-f32310705b3f/mzaf_16796881619991035581.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 96,
       "title": "Babaero (feat. Hev Abi)",
       "artist": "gins&melodies",
       "album": "Babaero (feat. Hev Abi) - Single",
@@ -1194,13 +1158,49 @@
       "last_week_position": null
     },
     {
-      "chart_date": "2026-12-30",
-      "rank": 100,
+      "chart_date": "2026-12-31",
+      "rank": 97,
+      "title": "Merry Christmas, Please Don't Call",
+      "artist": "Bleachers",
+      "album": "Merry Christmas, Please Don't Call - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/63/85/ce638513-9167-2a5c-2c4a-94b4c8f9f88f/198704216732_Cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/cd/e4/f9cde42f-cb75-0596-f412-627135b69c89/mzaf_10298030632271674528.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 98,
       "title": "Intentions (feat. Quavo)",
       "artist": "Justin Bieber",
       "album": "Changes",
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/21/4e/d2214ea9-97ff-46ef-ac45-7fca6fb73839/20UMGIM03126.rgb.jpg/600x600bb.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/ba/a8/2cbaa8bb-c55a-5be6-5dc8-8fdc4ce52ba2/mzaf_11048956195616316263.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 99,
+      "title": "Good Days",
+      "artist": "SZA",
+      "album": "Good Days - Single",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ef/09/cf/ef09cf1f-a057-6039-00d3-7b5d14c7eba1/886449006717.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/99/ac/4599ac97-8bf6-87df-a99f-c48b01e46a0a/mzaf_17564279299822541670.plus.aac.p.m4a",
+      "weeks_on_chart": null,
+      "peak_position": null,
+      "last_week_position": null
+    },
+    {
+      "chart_date": "2026-12-31",
+      "rank": 100,
+      "title": "past life (live from the eternal sunshine tour)",
+      "artist": "Ariana Grande",
+      "album": "the eternal sunshine tour live",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/4e/8f/5d4e8f4e-8567-d4ff-ca01-320480dad109/26UM1IM51134.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/52/42/f952428c-0fc3-711f-935f-53f813f4b0b5/mzaf_9617911063006837912.plus.aac.p.m4a",
       "weeks_on_chart": null,
       "peak_position": null,
       "last_week_position": null

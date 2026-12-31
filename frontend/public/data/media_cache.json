@@ -225,8 +225,8 @@
       "album": "The Real Me"
     },
     "alice::gdee": {
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/ba/29/71ba29b8-3c4f-0225-3fff-52145c05eb2b/199376198876_cover.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/4e/ac/494eac33-bdb8-7aed-32f1-a3be82d513a9/mzaf_14445762638741510853.plus.aac.p.m4a",
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/4d/5e/f44d5ec8-b729-2aad-e9ef-597a1a61d1be/cover.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/f1/3d/cff13dda-998d-5d40-0e77-38665945fe0b/mzaf_8714658357796541738.plus.aac.p.m4a",
       "album": "Alice - Single"
     },
     "aliens::bts": {
@@ -2474,6 +2474,11 @@
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/f6/56/bbf6566c-7137-0484-be0b-8bc05283e99f/mzaf_1914219810054297365.plus.aac.p.m4a",
       "album": "It's Only Me"
     },
+    "in my feelings::drake": {
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/59/2f/6c592f9b-99af-485a-461f-f379a98fd110/mzaf_4057620018861205477.plus.aac.p.m4a",
+      "album": "Scorpion"
+    },
     "in my room::julia wolf": {
       "image_url": "https://cdn-images.dzcdn.net/images/cover/b3bb0f69f3480fc29553ec00a59a3bb4/1000x1000-000000-80-0-0.jpg",
       "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/91/49/a291494e-5044-804e-c83d-6bc74d62f7d5/mzaf_1450876191646343228.plus.aac.p.m4a",
@@ -2510,9 +2515,9 @@
       "album": "ARIRANG"
     },
     "into you::ariana grande": {
-      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/70/0f/3f700f55-1c91-c890-8cb7-b8886f87b7f6/16UMGIM30042.rgb.jpg/600x600bb.jpg",
-      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f4/8f/e5f48f1b-ddc9-0c4c-5e15-94da4bef0d3f/mzaf_9147219823908813446.plus.aac.p.m4a",
-      "album": "Dangerous Woman (Video Album)"
+      "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/40/14/6e401443-8c15-2f21-4d2c-effe972c3838/16UMGIM30042.rgb.jpg/600x600bb.jpg",
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/eb/3d/afeb3dfa-4409-fa70-fc60-45aa76dd1b56/mzaf_13008636163254708650.plus.aac.p.m4a",
+      "album": "Dangerous Woman (Bonus Tracks Edition)"
     },
     "ipagdadamot kita feat ck yg::olg zak realest cram nateman": {
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/b3/41/deb341ae-2618-07ba-6341-8ae132476d1b/cover.jpg/600x600bb.jpg",
